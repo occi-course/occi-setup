@@ -163,3 +163,11 @@ YouTube videos used on the site. Scan to watch.
 ### Hall Partition
 
 <https://www.youtube.com/watch?v=KE86ERbx4cs>
+
+## Other links
+
+![QR code for Inventory Checker](../../assets/qr-inventory-checker.png)
+
+### Inventory Checker
+
+<https://tinyurl.com/occi-inventory>
