@@ -61,3 +61,7 @@ At least one bolt should be on each foot. Two is better.
 ![](../../../assets/eeb10beaddba.png)
 
 ![](../../../assets/83e7d3090545.png)
+
+![Coat Racks](../../../assets/womens-coat-racks.jpg)
+
+Coat Racks
