@@ -115,6 +115,10 @@ Here is the final view of the side wall on the men side, from the kitchen/dinnin
 
 ![](../../../assets/79124fa03c9e.png)
 
+![Men's shoe rack](../../../assets/hall-partition-shoe-rack-1.jpg)
+
+![Men's shoe rack](../../../assets/hall-partition-shoe-rack-2.jpg)
+
 ## Appendix
 
 Connecting partitions with T-foot

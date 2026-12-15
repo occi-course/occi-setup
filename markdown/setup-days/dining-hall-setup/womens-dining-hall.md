@@ -7,20 +7,28 @@
 - Tools and materials needed:  Measuring Tape, toolbox and wrenches for the dining hall partition
 - Estimated time: 3-4 hours
 
-![](../../../assets/4f733c395fea.png)
+![](../../../assets/womens-dining-overview.png)
 
 ## Women's section of the dining hall:
 
 - Review before setting it up.
 - There is a new thin set of 4 tables along the partition for more seating.
 
-![](../../../assets/21d63b9e8968.png)
-
 ## Traffic Flow:
 
 This is the anticipated flow for the men's dining hall traffic.  It will not always be possible, but the dining managers should understand this and help guide students the first day to set this pattern early.  We should also have printouts on the walls, and the markings on the floor to indicate where the line forms to clean up before exiting.
 
-![](../../../assets/63fefb790f76.png)
+## Signage:
+
+![Door with a handwritten Overflow Women's Dining sign](../../../assets/signage-overflow-womens-dining.jpg)
+
+Add a sign for overflow women's dining downstairs
+
+![Compost and trash signs next to the dirty dish depot](../../../assets/signage-compost-trash.jpg)
+
+![Notice board with signage for students](../../../assets/signage-notice-board.jpg)
+
+Signage for Students / Notice Board
 
 ## Reference from 2024 :
 

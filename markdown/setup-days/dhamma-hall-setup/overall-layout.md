@@ -20,4 +20,12 @@ Sequence of events:
   - Column distance between column 1,2,3 : 8 inches
   - Row distance between row A,B,C... : 9 inches (or one normal tissue box has usually been the same)
 
-![](../../../assets/2a2cf850ebc2.png)
+[Overall layout video](https://drive.google.com/file/d/1-BlnWipeY8Z8xrHc0ifAQ-TXjzB496qV/view)
+
+![](../../../assets/hall-layout-front.png)
+
+![Hall layout, rear rows N to T](../../../assets/hall-layout-rear.png)
+
+![Extra cushions and beanbags for students](../../../assets/extra-cushions-beanbags.jpg)
+
+Extra cushions and beanbags for students
