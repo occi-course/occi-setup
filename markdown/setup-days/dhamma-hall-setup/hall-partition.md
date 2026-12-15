@@ -119,6 +119,10 @@ Here is the final view of the side wall on the men side, from the kitchen/dinnin
 
 ![Men's shoe rack](../../../assets/hall-partition-shoe-rack-2.jpg)
 
+![Women's entrance shoe racks](../../../assets/hall-partition-shoe-rack-womens.jpg)
+
+Women's entrance shoe racks: set up shoe racks
+
 ## Appendix
 
 Connecting partitions with T-foot
