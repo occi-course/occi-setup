@@ -4,6 +4,36 @@
 
 [YouTube Video, Occidental course setup - Womens side Awnings (Hall entrance)](https://www.youtube.com/watch?v=-DiTbdK1aeE)
 
+Lessons from last year
+
+- Severe wind bent several poles near WH5 and the poles beside it. Inspect every pole before use and only use straight ones.
+- Water pooled on the tarp between the horizontal metal pipes at WH6 and WH7, up to 10-15 inches deep (roughly 50-100 gallons). It had to be pushed off by hand every morning.
+- Ratchet straps that pulled the poles toward each other put internal stress on the frame and probably contributed to the bending.
+- Stronger wind and rain are expected this year. Assume it will rain during setup and throughout the course.
+
+Updates for 2026
+
+Corner labels and angles
+
+- Orange masking tape labeled WH1, WH2, WH3 and so on marks the end of each bracket that holds a vertical pole. The numbers run in sequence starting from the top left of the layout shown in the video.
+- Before assembling, lay out every corner piece next to its label and confirm it is in the right position.
+- The corners are not all 90 degrees. The rear corners are slightly less than 90 degrees and WH5 (front) is slightly more than 90 degrees. A wrong corner piece will not fit.
+- Poles are easy to swap. Corner pieces are the critical parts, so place them first.
+
+Preventing water pooling
+
+- Place four 2-inch PVC pipes, about 4 feet long, near WH5 under the tarp. Bungee them to the railing so they push the tarp up and keep it stretched.
+- Place one PVC pipe, about 10 feet long, at the bottom of the stairs. Bungee it to the railing with small bungee cords so the tarp stays open and does not fold over.
+- Experimental (untested): stand two vertical PVC poles inside the tarp between WH6 and WH7. Set each in a wooden base (a 2-inch thick block of wood with a 1 3/4-inch hole drilled in it; the PVC outer diameter is 1.66 inches). The top of each pole pushes the tarp up and the tarp tension holds it in place, creating a tent effect so water keeps rolling off. Keep the poles out of the walking path so nobody bumps them.
+- Experimental (untested): wedge blocks of Styrofoam between the tarp and the metal roof pipe near the top of the roof to add height and slope.
+- Check the tarp for pooling every day and push off any water. Take photos of what works and what does not.
+
+Side wind tarp
+
+- Attach a white 10 ft x 8 ft tarp on the open side of the awning, from WH4 (or WH5) down to the handrail on the right side of the stairs.
+- Bungee it to the frame and the handrail, keeping it taut.
+- This blocks wind and rain from the side and reduces the parachute effect of the roof.
+
 Start by clearing off the deck outside the women’s dhamma hall entrance. Make sure to remove all the deck furniture and especially the metal coat racks that can hurt if you bump into them while assembling this contraption. All these items can be moved near the AT entrance.  You’ll bring most of these items back later.
 
 Bring out all the hardware and separate the poles by size.
@@ -56,7 +86,13 @@ Once the tarp is on the roof, you are mostly done. Now get a few more people to 
 
 Once the awning is in its proper position, with the rear touching the building wall, the feet are bolted down on the deck. Align the feet so that a slot of the deck shows and then put a bolt thru. The wing-nut is screwed on from under the deck (go downstairs, stand on a ladder or table and screw it on).
 
-At least one bolt should be on each foot. Two is better.
+Every foot must be bolted down. Use at least two bolts per foot, and up to four where possible. Use a 3-inch bolt with a washer on top and a wing nut underneath, and tighten the wing nut with your hand and then pliers.
+
+Extra anchoring
+
+- Build and bolt down the frame first. Then add ropes and straps where the awning looks least secure.
+- Run ropes from the corners to the railing or to the floor and fasten them firmly so the wind cannot lift the roof.
+- Use ratchet straps only to hold the awning down to the floor or the railing. Never use them to pull poles toward each other.
 
 ![](../../../assets/eeb10beaddba.png)
 
@@ -65,3 +101,22 @@ At least one bolt should be on each foot. Two is better.
 ![Coat Racks](../../../assets/womens-coat-racks.jpg)
 
 Coat Racks
+
+Team, safety and logistics
+
+- Build this awning first, on day 1. Build the other two awnings on day 2.
+- Plan on at least 4 people. Raising the roof and placing the legs needs 5 or 6.
+- Leads should review this page and the video beforehand and guide the rest of the team through each step.
+- Safety: ladders and metal poles are heavy and swing. Call out each lift and move, stay aware of the poles, and stop working when it gets dark or the deck is slippery.
+- Wear work gloves and a rain jacket with a hood. It will be cold and wet, and cell reception is poor.
+- Start around 10 am. Take a lunch break, then a group sit at 2:30 pm. Bring printouts of this page.
+
+Tools and materials checklist
+
+- 3-inch bolts, washers and wing nuts, and pliers
+- Ropes, ratchet straps and bungee cords
+- PVC pipes and wooden bases
+- White 10 ft x 8 ft side tarp
+- Styrofoam blocks
+- Work gloves, flashlights and headlamps
+- Printouts of this page
