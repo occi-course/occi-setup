@@ -5,20 +5,16 @@
 - Tools and materials needed:  Measuring tape, brooms to clean floors, painters tape, printed copies of the schematic.
 - Estimated time: 2 full days :)
 
-[Dhamma_Hall_Updated_Oct2025.pdf](https://drive.google.com/file/d/122kiLFGz4D33ZF3IChGlWAJPGH4xK_xT/view)
+[Dhamma Hall Schematic Latest](https://drive.google.com/file/d/122kiLFGz4D33ZF3IChGlWAJPGH4xK_xT/view)
 
-Dhamma\_Hall\_Updated\_Oct2025.pdf
+Dhamma Hall Schematic Latest
 
 Sequence of events:
 
 - Create piles of 2x2's, cushions, toppers on the side, also away from the windows, as window papering will need to happen.
 - Floors need to be cleaned / mopped eventually before the cushions are laid out (likely Day -1)
 - Start by reviewing the diagram and measuring and marking where the chowkis will be positioned.  Everything will anchor off of that.
-- Key measurements:
-
-  - Distance from the AT seat to the first row : 100 inches
-  - Column distance between column 1,2,3 : 8 inches
-  - Row distance between row A,B,C... : 9 inches (or one normal tissue box has usually been the same)
+- Key measurements: Refer to the schematic above, which has the latest updates to the dimensions. Backup link: [Dhamma Hall Schematic Latest](https://drive.google.com/file/d/122kiLFGz4D33ZF3IChGlWAJPGH4xK_xT/view)
 
 [Overall layout video](https://drive.google.com/file/d/1-BlnWipeY8Z8xrHc0ifAQ-TXjzB496qV/view)
 
