@@ -115,14 +115,6 @@ Here is the final view of the side wall on the men side, from the kitchen/dinnin
 
 ![](../../../assets/79124fa03c9e.png)
 
-![Men's shoe rack](../../../assets/hall-partition-shoe-rack-1.jpg)
-
-![Men's shoe rack](../../../assets/hall-partition-shoe-rack-2.jpg)
-
-![Women's entrance shoe racks](../../../assets/hall-partition-shoe-rack-womens.jpg)
-
-Women's entrance shoe racks: set up shoe racks
-
 ## Appendix
 
 Connecting partitions with T-foot
@@ -140,3 +132,13 @@ For futher stability, tape them together onto the floor as below, with duck tape
 ![](../../../assets/4fcef73a8a0a.png)
 
 ![](../../../assets/0b3f43aa7c7a.png)
+
+## Build Shoe Racks as shown
+
+![Men's shoe rack](../../../assets/hall-partition-shoe-rack-1.jpg)
+
+![Men's shoe rack](../../../assets/hall-partition-shoe-rack-2.jpg)
+
+![Women's entrance shoe racks](../../../assets/hall-partition-shoe-rack-womens.jpg)
+
+Women's entrance shoe racks: set up shoe racks
