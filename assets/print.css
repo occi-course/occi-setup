@@ -1,0 +1,25 @@
+/* Printer-friendly layout. Loaded by print.js on every page. */
+#occi-print-btn{position:fixed;right:16px;bottom:16px;z-index:2147483647;padding:10px 16px;border:0;border-radius:24px;background:#1a73e8;color:#fff;font:500 14px Roboto,Arial,sans-serif;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+#occi-print-btn:hover,#occi-print-btn:focus{background:#1558b0}
+
+@media print{
+  @page{margin:.5in}
+  html,body{height:auto!important;overflow:visible!important;background:#fff!important}
+  #occi-print-btn,header,nav,footer,.bKy5e,iframe,[role=banner],[role=navigation],[aria-label="Copy heading link"],.j10yRb{display:none!important}
+  /* Google Sites lays out with fixed/absolute/sticky positioning and viewport heights; flatten it */
+  body *{position:static!important;max-height:none!important;min-height:0!important;box-shadow:none!important}
+  body,body div,body section{height:auto!important}
+  body div,body section,body main{margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;max-width:100%!important;width:auto!important;float:none!important;overflow:visible!important}
+  section{padding-top:0!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important}
+  section>div{padding-top:0!important;padding-bottom:0!important}
+  /* keep text indents but use the full page width */
+  ul,ol{padding-left:0!important}
+  li{margin-left:1.2em!important}
+  p,li{orphans:3;widows:3}
+  h1,h2,h3,h4{break-after:avoid;page-break-after:avoid}
+  a{color:#000!important;text-decoration:underline}
+  /* images: never split, never wider or taller than the page area */
+  img{display:block;width:auto!important;height:auto!important;max-width:100%!important;max-height:4.5in!important;object-fit:contain;break-inside:avoid;page-break-inside:avoid}
+  figure,picture,table,tr{break-inside:avoid;page-break-inside:avoid}
+  table{max-width:100%!important}
+}
